@@ -7,7 +7,12 @@ CREATE TABLE IF NOT EXISTS dados_maquina (
   manutencao_corretiva BOOLEAN,
   manutencao_preventiva BOOLEAN,
   pecas_boas INTEGER,
-  pecas_ruins INTEGER
+  pecas_ruins INTEGER,
+  tensao FLOAT,
+  corrente FLOAT,
+  fp FLOAT,
+  potencia_ativa FLOAT,
+  energia_ativa FLOAT
 );
 
 CREATE INDEX IF NOT EXISTS idx_dados_maquina_datahora

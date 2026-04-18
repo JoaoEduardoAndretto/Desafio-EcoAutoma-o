@@ -9,12 +9,18 @@ services:
       - ./db/init.sql:/docker-entrypoint-initdb.d/init.sql:ro
     networks:
       - app-network
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U admin -d ex001"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
 
   ingestion:
     build: ./ingestion
     env_file: .env
     depends_on:
-      - postgres
+      postgres:
+        condition: service_healthy
     networks:
       - app-network
 

@@ -116,7 +116,7 @@ WHERE $__timeFilter(datahora)
 * **Disponibilidade**: % de tempo em que a máquina esteve pronta para operar (sem paradas, desligamentos e manutenções).
 * **Performance**: (peças boas produzidas/hora) ÷ (meta de produção) × 100
 * **Qualidade**: (peças boas ÷ peças produzidas) × 100
-* **OEE**: Disponibilidade × Performance × Qualidade
+* **OEE**: Disponibilidade × Performance × Qualidade  
 * **Total de peças produzidas**: soma de `pecas_boas` no intervalo.
 * **Total de peças defeituosas**: soma de `pecas_ruins` no intervalo.
 > Obs: Meta de produção = 100 peças/hora.
