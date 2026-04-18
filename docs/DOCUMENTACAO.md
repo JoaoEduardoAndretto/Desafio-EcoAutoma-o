@@ -32,17 +32,17 @@ Criei um dashboard no Grafana que monitora 6 KPIs de uma máquina usando dados e
 ### Dashboard
 
 #### Últimos 5 minutos
-![Dashboard](docs/dashboard.png)
+![Dashboard](dashboard.png)
 
 #### Últimos 15 minutos
-![Dashboard1](docs/dashboard1.png)
+![Dashboard1](dashboard1.png)
 
 #### Últimos 30 minutos
-![Dashboard2](docs/dashboard2.png)
+![Dashboard2](dashboard2.png)
 
 
 ### Arquivo JSON
 
 O dashboard pode ser importado usando o arquivo:
 
-`grafana/dashboards/dashboard_oee.json`
+`grafana/provisioning/dashboards/dashboard_oee.json`
